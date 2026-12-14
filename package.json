@@ -4,7 +4,7 @@
   "description": "Efficiently serve static files using Node.js and Docker containers.",
   "main": "index.js",
   "scripts": {
-    "test": "mocha tests/*.test.js",
+    "test": "node --test --test-concurrency=1 --test-force-exit --test-timeout=30000 tests/*.test.js",
     "start": "node index.js"
   },
   "repository": {
@@ -34,7 +34,6 @@
   },
   "devDependencies": {
     "chai": "^4.3.7",
-    "mocha": "^10.4.0",
     "supertest": "^7.0.0"
   }
 }
